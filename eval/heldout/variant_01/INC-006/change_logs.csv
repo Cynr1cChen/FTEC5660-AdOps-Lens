@@ -1,0 +1,3 @@
+change_id,timestamp,scope_placement,scope_dsp,scope_media_type,category,summary,expected_direction,owner_team
+CHG-1127-01,2026-11-27T11:30:00+08:00,P02_Splash,DSP_InHouse,*,BID_STRATEGY,An auction bidding experiment was rolled back to its previous reservation rules.,UNKNOWN,Bid_Strategy_Eng
+CHG-1127-02,2026-11-27T06:30:00+08:00,P03_RewardVideo,DSP_PartnerA,*,BUDGET_EVENT,A large guaranteed campaign allocation reached its scheduled end.,UNKNOWN,Demand_Budget_Eng

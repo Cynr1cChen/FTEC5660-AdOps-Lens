@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "recorded_at_utc": "2026-11-27T08:46:04.667284+00:00",
+  "files": {
+    "backend/agent.py": "c0e58e69f7be2792a1c9174ad52aae7e24bda0b202d4324c79dc6f56bfcffd0b",
+    "backend/api.py": "f19213cb819615ec7affef58b1b1e4b23a4f386e239bd799297f86871e0574dc",
+    "backend/datasets.py": "c9377f744983c9082aa3a05b5662a7d0bad76e3c67d2f65de750b0ff59ceb4e5",
+    "backend/diagnostics.py": "e9ba5111a5c8a9b492e2ab027084064d1e90c51de920c6eefa0d8326efab832e",
+    "backend/evidence.py": "94b611d3cf3d7c130c148c446e05201d032e7b03ada1a2bcf410fb131c82b519",
+    "backend/investigation.py": "a9f462028d9686ca18968260281120a13bd8365014d3be480f1066a238f5a315",
+    "backend/model.py": "a4cea88936f14acdd568cc58a3c9a4158be121f859b769a6a373c590f827e9c8",
+    "backend/store.py": "41df42e1e0dc078fc754a74a6ebf831b2cc39861d441362c4a67cba1c7d0aa5d",
+    "backend/supplements.py": "816e712dcb5c8704d983faac8b099cb623278fe4b709a1f142cd806f8435ccfb",
+    "backend/tools.py": "1486e1d23c9e4fcb24f095ad1046385528d205d3e1b4492eaec1c14d1dbd8b00",
+    "data/generate_cases.py": "446f5719474bc12098d53f07bd2b17def5ffc87752a548bbd580d686b9f83e45",
+    "data/schema.py": "ac718980b20a734e89b507ef86a277cf747fd7cad1e5291923494a9290ebe864",
+    "eval/freeze.py": "d24143da7d3a4a00ee8ca7f6036a514a20970d0679a83f0c3f6e8398c7035c3c",
+    "eval/protocol.py": "28aabc753917fd6f69b3530262ffb560d9f585dd18ea956acebe3a104c8c2826",
+    "eval/runner.py": "729b3f950fd73038149555c132eb046f3c3713a5652364d2546861e0bb20aea2",
+    "eval/scoring.py": "c7189d6520bded3e92b67d25ff1ccb417844f60f1b038d977e87b1899aca0333",
+    "pyproject.toml": "e591c8a8551f59eb650accb0b648acd9f737f0e51a0b98ef43cc18b7dfcd24f4",
+    "uv.lock": "2315c63f41709540211ebdd38e6d802ea9bc5deabb171617bfe0fb76539e97b2"
+  }
+}

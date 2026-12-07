@@ -1,0 +1,8 @@
+{
+  "assessment_status": "MIX_DOMINATED_SHIFT",
+  "total_delta_cny": -57837.5,
+  "mix": {
+    "dimension": "media_type",
+    "negative_mix_positive_rate": true
+  }
+}

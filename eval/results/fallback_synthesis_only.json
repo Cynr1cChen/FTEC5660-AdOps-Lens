@@ -1,0 +1,40 @@
+{
+  "fault": "local HTTP 503 on the primary transport",
+  "real_fallback": "glm-5.3-flash",
+  "case_id": "INC-004",
+  "status": "failed",
+  "injected_requests": 1,
+  "fallback_requests": 1,
+  "telemetry": {
+    "phase": "initial",
+    "status": "COMPLETED",
+    "assessment_status": "MIX_DOMINATED_SHIFT",
+    "elapsed_sec": 35.464,
+    "new_model_evidence": [],
+    "model_call_status": "DEGRADED",
+    "model_used": null,
+    "model_attempts": [
+      {
+        "model": "deepseek-flash",
+        "status": "FAILED",
+        "message": "deepseek-flash returned HTTP 503",
+        "latency_sec": 0.0,
+        "usage": {}
+      },
+      {
+        "model": "glm-5.3-flash",
+        "status": "FAILED",
+        "message": "glm-5.3-flash request timed out (ReadTimeout)",
+        "latency_sec": 35.357,
+        "usage": {}
+      }
+    ],
+    "fallback_triggered": true,
+    "model_steps": 2,
+    "model_tool_calls": 0,
+    "model_tokens": 0,
+    "steps_used": 8,
+    "tool_query_budget": 24,
+    "latency_sec": 35.428
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "case_id": "INC-129",
+  "project_id": "ADX_CrossMedia_Monetization",
+  "revenue_metric_name": "estimated_revenue_cny",
+  "revenue_definition": "Estimated advertising revenue, CNY.",
+  "request_counting_unit": "single_route_routed_requests",
+  "currency": "CNY",
+  "timezone": "Asia/Hong_Kong",
+  "baseline_window": {
+    "start_date": "2026-11-11",
+    "end_date": "2026-11-11",
+    "label": "2026-11-11 (Wed)"
+  },
+  "anomaly_window": {
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-12",
+    "label": "2026-11-12 (Thu)"
+  },
+  "comparison_windows": {
+    "dod": {
+      "start_date": "2026-11-11",
+      "end_date": "2026-11-11",
+      "label": "2026-11-11 (Wed)"
+    }
+  },
+  "compare_mode_used": "dod",
+  "normal_variance_band_pct": 4.2,
+  "table_freshness_status": "COMPLETE",
+  "expected_hours_per_day": 24,
+  "fanout_1_to_n_dsp": false,
+  "available_optional_fields": [],
+  "known_data_caveats": "Synthetic data for a read-only advertising revenue investigation.",
+  "preset_supplements": [
+    "sup_opt_1"
+  ],
+  "previous_partition": "INC-128"
+}

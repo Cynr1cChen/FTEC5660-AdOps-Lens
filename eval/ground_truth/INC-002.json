@@ -1,0 +1,12 @@
+{
+  "quality": "DATA_INCOMPLETE",
+  "missing_hours": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "duplicate_keys": 1
+}

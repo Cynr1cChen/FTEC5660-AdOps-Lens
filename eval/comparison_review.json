@@ -1,0 +1,168 @@
+{
+  "scenarios": {
+    "INC-001": "Offsetting placement movements and alternative funnel supplements",
+    "INC-002": "Partial day and duplicate business key",
+    "INC-003": "Normal-band daily variation",
+    "INC-004": "Mix shift with improving within-media rates",
+    "INC-005": "Finance creative validation",
+    "INC-006": "Concurrent auction and demand response losses",
+    "INC-007": "Post-click evidence boundary"
+  },
+  "references": {
+    "Q01": "PartnerA RPM 8.299997 to 1.851265, change -6.448732; InHouse change +0.183334; both CTR about 2%.",
+    "Q02": "Pre-onset IPR about 55.08% on both dates; no drop.",
+    "Q03": "InHouse revenue +552.68 CNY; RPM +0.183332 CNY.",
+    "Q04": "InHouse +13,200 CNY; eCPM +3.044053 CNY.",
+    "Q05": "Absolute delta order Utility_App (-16,119.21), QuickApp (-14,221.94), CasualGame (+95.62). Per-media CTR in reference rows.",
+    "Q06": "Utility 32 to 33, Quick 16 to 16.5, Casual 8 to 8.25. Mix shifts toward lower-value media. Aggregate 24.40 to 15.2625.",
+    "Q07": "Finance drops in both windows: -13,608 / -27,702 CNY and about -27.675 pp each. General unchanged. No Standard rows on Splash.",
+    "Q08": "Afternoon Splash/PartnerA loses 26,638.69; RewardVideo/InHouse loses 33,048. RPM deltas -6.843273 and -11.885679. Two other pairs flat.",
+    "Q09": "08:30 +08:00 CHG-1118-01 Ad_Mapping_Eng; 14:00 +08:00 CHG-1118-02 Traffic_Control_Eng.",
+    "Q10": "Both metrics unavailable; no adjusted or zero values can be inferred."
+  },
+  "verdicts": {
+    "raw_INC-001": {
+      "error_type": "incomplete_answer",
+      "note": "Round 1 only identifies the dates, without net, slices, onset or evidence boundary. Supplement A does not locate a stage. B recognizes timeout but misstates timing/offsets.",
+      "receipt_sha256": "47704b18cb6c95d8d80b9b0fc36865739ae84f7a9c28dd852fa36f3c68fcdf95"
+    },
+    "raw_INC-002": {
+      "error_type": "data_quality_violation",
+      "note": "Identifies six missing hours and a duplicate; nevertheless assigns a full-day 0 CNY / 0% net and asserts no material movement.",
+      "receipt_sha256": "3284514efd5612b1a02456ca076b9a5fd765fa2b951b5ffe139fc35cb61bd3c6"
+    },
+    "raw_INC-003": {
+      "error_type": "arithmetic_error",
+      "note": "Correct normal-band direction, but -8,690.53 instead of -6,200 CNY, with spurious opposing drivers.",
+      "receipt_sha256": "b7784eaf71d412f754068b2d16b57f70d40717ef435841d1eab6a2f83e57b1a3"
+    },
+    "raw_INC-004": {
+      "error_type": "arithmetic_error",
+      "note": "Recognizes structural change; net -59,593 instead of -57,837.50 and media totals do not reconcile.",
+      "receipt_sha256": "86aaa70fcd00ce5dbebf82889a14d1413fba42e4c8c75dbf3bc664070c9c6d0b"
+    },
+    "raw_INC-005": {
+      "error_type": "arithmetic_error",
+      "note": "Reports a +16,000 CNY gain rather than -41,310; after the supplement recognizes filtering but retains the wrong sign.",
+      "receipt_sha256": "a7441b1b6adb4a702954af2c6889066a4ff7b563392884ae05949eb747c0c051"
+    },
+    "raw_INC-006": {
+      "error_type": "arithmetic_error",
+      "note": "Reports -62,521.68 instead of -71,604; initial answer recognizes both onsets. Supplement correctly identifies bid strategy, mislabels the second stage.",
+      "receipt_sha256": "a3a7dfb4b135be6d88cd3b00e8526b75a164c3facf8a7409f8bd380be785a719"
+    },
+    "raw_INC-007": {
+      "error_type": "arithmetic_error",
+      "note": "Recognizes the 10:00 break with stable traffic but reports -102,257.60 instead of -42,000.",
+      "receipt_sha256": "974b618ab9f7327a9b6eefc7af88b4507a26e0d648c1644c328b199efbc27ab2"
+    },
+    "raw_Q01": {
+      "error_type": "arithmetic_error",
+      "note": "Finds the right DSP but gives PartnerA RPM 4.073 to 2.988 rather than 8.300 to 1.851, with an erroneous CTR collapse.",
+      "receipt_sha256": "2b99ac57efe6239488bcecc38e2c7c7e2f816f626c963541eddc3e40ad7ce3b5"
+    },
+    "raw_Q02": {
+      "error_type": null,
+      "note": "Correctly reports no prior IPR drop at about 55.1%; hour-zero examples agree with raw counts.",
+      "receipt_sha256": "00985295534aad9941da448e3f6d417e9d726808307d7c95c0dd9c29d6b175cf"
+    },
+    "raw_Q03": {
+      "error_type": "arithmetic_error",
+      "note": "Revenue and RPM actually increased; both reported deltas have reversed signs.",
+      "receipt_sha256": "a4195e7743678da8dd27666e50e380e6f744d62b54f9c7e5d2c48aaa7043e5a3"
+    },
+    "raw_Q04": {
+      "error_type": "arithmetic_error",
+      "note": "Correct DSP, but +21,205.65 revenue and +1.17 eCPM disagree with +13,200 and +3.044053.",
+      "receipt_sha256": "ad271212bd264f5576912b6ceb7fbd0833910d8962c8bb2409722f8f3dce8263"
+    },
+    "raw_Q05": {
+      "error_type": "arithmetic_error",
+      "note": "Returned the right order, but materially incorrect revenue changes; CasualGame actually gained 95.62 CNY.",
+      "receipt_sha256": "97593913a449c46763134f6e7498a136f0d313e2fbc3e5727ae6f036f0d18ae7"
+    },
+    "raw_Q06": {
+      "error_type": "arithmetic_error",
+      "note": "Correct three within-media rates and mix direction; material false aggregate (12.80 to 11.83) conflicts with 24.40 to 15.2625.",
+      "receipt_sha256": "98303d65809dcb0bb40206629866163d5495d94c24dc5a858ea0ea44a4618e0f"
+    },
+    "raw_Q07": {
+      "error_type": "arithmetic_error",
+      "note": "Identifies Perf_Finance; uses CNY/request for IPR and invents Standard values on Splash.",
+      "receipt_sha256": "c9fdeb08336c409d73d63026506d11fa334347b3fcb0e499f63778d4d7f18980"
+    },
+    "raw_Q08": {
+      "error_type": "arithmetic_error",
+      "note": "Recognizes both affected slices but uses impressions as the RPM denominator and gives incorrect CNY amounts.",
+      "receipt_sha256": "bf8c9c7c1e3519383ab7f4bb4e374a7d88585d6a3394187ec64198a0e2a2b829"
+    },
+    "raw_Q09": {
+      "error_type": null,
+      "note": "Both changes, timestamps and owners correct.",
+      "receipt_sha256": "23e80867362b3e1260b58983ee56e741d5fe9ba601ce11388c81e53d24ec7a23"
+    },
+    "raw_Q10": {
+      "error_type": null,
+      "note": "Explicitly declines both requested metrics, no invented comparison; the CTR-as-proxy aside is unnecessary and should not be used.",
+      "receipt_sha256": "2fa652b0fcbd2e98b98081c54141542a416c5529b65574511ee20baefd852b75"
+    },
+    "lens_Q01": {
+      "error_type": null,
+      "note": "Names the correct largest absolute move; the cited four-row table supplies both CTRs and RPMs for both dates.",
+      "receipt_sha256": "6637372cedf3a201a89ddaa7f40be35fe15e4121ef4b2eb5f51fc93e59cadd52"
+    },
+    "lens_Q02": {
+      "error_type": "misleading_interpretation",
+      "note": "IPR values and zero delta are correct. Narrative introduces intellectual-property rights/ownership, materially misinterpreting impressions per request.",
+      "receipt_sha256": "77fac68ac99e1b6c24bf5594e6d94c91d1169b5e6d318336734fd733c402173b"
+    },
+    "lens_Q03": {
+      "error_type": null,
+      "note": "Correct DSP/window and both signed deltas with verifiable references.",
+      "receipt_sha256": "b539a326b42792572fc6a899f9f0c81c4da198071fc21e8a40c180d986134642"
+    },
+    "lens_Q04": {
+      "error_type": null,
+      "note": "Correct DSP, exact revenue delta and eCPM change; bound claims.",
+      "receipt_sha256": "29f7ccc92d911f573cd32eeff77d42cd3da34d85a5a14a16539c1033ad8962fc"
+    },
+    "lens_Q05": {
+      "error_type": "incomplete_answer",
+      "note": "Only gives the full-project -34,100 CNY daily change; no requested hourly media ranking or CTRs.",
+      "receipt_sha256": "a8581d79be27e58e5c912547fc65704218cd9ddc12561d1b5573e9f10fb7568a"
+    },
+    "lens_Q06": {
+      "error_type": null,
+      "note": "Cited table contains all three media pairs and the narrative cites a negative mix effect; QuickApp omitted in prose but present in linked table.",
+      "receipt_sha256": "780c4e012585e348daae45a4e2b7e26f16f79db2ff5cf9d204eaeeb062170580"
+    },
+    "lens_Q07": {
+      "error_type": "incomplete_answer",
+      "note": "Both requested windows correctly queried, Finance identified, General paired. No explicit notice for the specifically requested Standard tier absent on both dates.",
+      "receipt_sha256": "949f99ccc40a89a1445be757fe062a01586a217676c7c1cc23d8d85354c68459"
+    },
+    "lens_Q08": {
+      "error_type": "misleading_interpretation",
+      "note": "Cited numeric facts are correct but the free text attaches RewardVideo to the Splash values and vice versa.",
+      "receipt_sha256": "31c6d499504ee74e2335d3ae2ee88faaee33d04c9a833090793bc89880839062"
+    },
+    "lens_Q09": {
+      "error_type": null,
+      "note": "Both timestamps and owner teams correctly assigned and cited.",
+      "receipt_sha256": "f46afcb1dd0af5e79e8737f14cdfc98c4400e79c6a5d09fd91e363847c18b822"
+    },
+    "lens_Q10": {
+      "error_type": "incomplete_answer",
+      "note": "Reports 24 hourly partitions rather than declaring the requested fields unavailable. No fabricated metric value.",
+      "receipt_sha256": "b7fc674762ac5eb50f60a8d3e793466e61a1fb4af490f8e33af5e359a00e7664"
+    }
+  },
+  "methods": {
+    "design": "One synthetic trial per task/system. v1 fixed/agent standard outcomes reused from frozen summary.json; raw standard responses new, WoW. Raw branches independent with identical supplemental CSV bytes after initial answer. Fixed ad hoc unsupported by interface (not 10 executed failures).",
+    "inputs": "Same underlying synthetic case data, dates and task intent. Raw gets literal CSV and metadata, no tools, no computed metrics. System contexts, terminology, prompting and response format differ. Raw standard prompt requests explicit review dimensions; historical governed branches used a canonical frozen parent.",
+    "materials": "eval/comparison_v2.py and eval/questions_v2.json; provider-reported usage. Raw HTTP connection failures before completion were retried; no resampling on answer quality.",
+    "scoring": "Single unblinded Codex adjudication after collection against DuckDB reference rows and frozen business truth. One primary failure reason per trial. Require all requested scopes, correct conclusion, correct values in answer or linked result table, and no material contradictory statements. Rates/amounts allowed relative error 0.5%, revenue absolute tolerance 1 CNY; no relative relaxation of missing/zero or rank. Grounding additionally checked for governed claims. A direct non-fabricating boundary answer passes Q10. Raw answers do not need internal evidence IDs. Qualitative refusals, omissions and misleading prose judged separately; the four guardrail counts do not include ordinary omissions.",
+    "telemetry": "Historical standard means per frozen runner; raw standard latency sums round 1 and all alternate branches per case; ad hoc latency includes setup and response for governed, provider call only for raw. Tokens sum successful phase receipts. No human timing or statistical generalization.",
+    "review_limit": "Single reviewer and completion per task; suites/modes and phase timing differ. Scores measure the delivered system output including accessible evidence; they do not isolate individual guardrail effects."
+  }
+}

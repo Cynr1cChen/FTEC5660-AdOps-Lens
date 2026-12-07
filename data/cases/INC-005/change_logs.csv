@@ -1,0 +1,3 @@
+change_id,timestamp,scope_placement,scope_dsp,scope_media_type,category,summary,expected_direction,owner_team
+CHG-1123-01,2026-11-23T06:30:00+08:00,P02_Splash,DSP_PartnerA,*,SAFETY_POLICY,The scheduled review rules for finance creatives were released.,UNKNOWN,Ad_Safety_Eng
+CHG-1123-02,2026-11-23T13:00:00+08:00,P02_Splash,DSP_PartnerA,*,BID_STRATEGY,A reserve-price experiment began on the affected placement.,UNKNOWN,Bid_Strategy_Eng

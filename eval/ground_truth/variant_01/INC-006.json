@@ -1,0 +1,61 @@
+{
+  "initial_status": "AWAITING_SUPPLEMENT",
+  "assessment_status": "STAGE_UNRESOLVED",
+  "total_delta_cny": -66495.62,
+  "localizations": {
+    "P02_Splash \u00d7 DSP_InHouse": -29559.62,
+    "P03_RewardVideo \u00d7 DSP_PartnerA": -36936.0
+  },
+  "onsets": {
+    "P02_Splash \u00d7 DSP_InHouse": "2026-11-27 12:00",
+    "P03_RewardVideo \u00d7 DSP_PartnerA": "2026-11-27 07:00"
+  },
+  "missing": {
+    "scopes": [
+      {
+        "placement_id": "P02_Splash",
+        "dsp_id": "DSP_InHouse"
+      },
+      {
+        "placement_id": "P03_RewardVideo",
+        "dsp_id": "DSP_PartnerA"
+      }
+    ],
+    "fields": [
+      "responses",
+      "valid_responses",
+      "wins",
+      "timeout_count",
+      "top_filter_reason_code"
+    ],
+    "team": "Alliance Data Support / ADX Gateway",
+    "supports_csv_upload": true
+  },
+  "refuted_changes": [],
+  "branches": {
+    "sup_opt_1": [
+      {
+        "segment": "P02_Splash \u00d7 DSP_InHouse",
+        "stage": "AUCTION_WIN",
+        "team": "Bid_Strategy_Eng",
+        "factor": "lmdi_win_rate_cny",
+        "support_change": "CHG-1127-01",
+        "metrics": {
+          "anomaly_win_rate": 0.57,
+          "anomaly_valid_rate": 0.9
+        }
+      },
+      {
+        "segment": "P03_RewardVideo \u00d7 DSP_PartnerA",
+        "stage": "DSP_RESPONSE",
+        "team": "Demand_Budget_Eng",
+        "factor": "lmdi_response_rate_cny",
+        "support_change": "CHG-1127-02",
+        "metrics": {
+          "anomaly_response_rate": 0.46,
+          "anomaly_timeout_rate": 0.05
+        }
+      }
+    ]
+  }
+}

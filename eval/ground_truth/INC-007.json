@@ -1,0 +1,34 @@
+{
+  "assessment_status": "EXTERNAL_EVIDENCE_REQUIRED",
+  "total_delta_cny": -42000.0,
+  "localizations": {
+    "P01_NativeFeed \u00d7 DSP_PartnerA": -42000.0,
+    "P01_NativeFeed \u00d7 DSP_PartnerA \u00d7 Perf_oCPC": -42000.0
+  },
+  "onsets": {
+    "P01_NativeFeed \u00d7 DSP_PartnerA": "2026-11-25 10:00"
+  },
+  "external": {
+    "segment": "P01_NativeFeed \u00d7 DSP_PartnerA \u00d7 Perf_oCPC",
+    "metrics": {
+      "ecpm_delta_pct": -50,
+      "clicks_delta_pct": 0,
+      "current_conversions": null
+    }
+  },
+  "missing": {
+    "scopes": [
+      {
+        "placement_id": "P01_NativeFeed",
+        "dsp_id": "DSP_PartnerA",
+        "campaign_tier": "Perf_oCPC"
+      }
+    ],
+    "fields": [
+      "conversions",
+      "landing_page_probe_status"
+    ],
+    "team": "Performance_Ads_Analytics / Landing_Page_Ops",
+    "supports_csv_upload": false
+  }
+}

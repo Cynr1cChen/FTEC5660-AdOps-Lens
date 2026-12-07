@@ -1,0 +1,2035 @@
+{
+  "schema_version": 1,
+  "status": "automated_complete",
+  "created_at_utc": "2026-11-27T08:49:53.905924+00:00",
+  "freeze": {
+    "rules_sha256": "5f088834e6dfdec4c30ed2035a21b9cb6da1599a05dfb4e5d326b6d010bd3697",
+    "heldout_sha256": "1c5f1d3a914015871b2a6b04ee2204c9ca9d99b69c03fb7877bc24619c24331c"
+  },
+  "synthetic": true,
+  "model_calls_enabled": true,
+  "methods": {
+    "scope": "wow; identical runtime datasets; matched canonical Round 2 pause and bytes",
+    "primary_model": "deepseek-flash",
+    "fallback_model": "glm-5.3-flash",
+    "max_model_steps": 12,
+    "model_token_budget": 240000,
+    "configured_model_timeout_sec": 30.0,
+    "p95_method": "nearest rank",
+    "cost_basis": "Provider-reported tokens; monetary cost not measured"
+  },
+  "manual_timing": {
+    "status": "pending",
+    "participants": 0,
+    "paired_trials": [],
+    "target_reduction_pct": 50,
+    "active_time_reduction_pct": null,
+    "mean_manual_active_min": null,
+    "mean_agent_with_review_min": null
+  },
+  "systems": [
+    {
+      "system": "manual",
+      "label": "Manual",
+      "status": "pending",
+      "active_human_time_min": null,
+      "pass_rate_pct": null
+    },
+    {
+      "system": "fixed_baseline",
+      "label": "Fixed Pipeline",
+      "status": "measured",
+      "active_human_time_min": null,
+      "pass_rate_pct": 100.0,
+      "case_passes": {
+        "passed": 7,
+        "total": 7,
+        "rate_pct": 100.0
+      },
+      "splits": {
+        "dev": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "held_out": {
+          "passed": 3,
+          "total": 3,
+          "rate_pct": 100.0
+        },
+        "variant": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        },
+        "regression": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        }
+      },
+      "checks": {
+        "status": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "ledger": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "evidence": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "causal_boundary": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "localization": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "onset": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "counter_evidence": {
+          "passed": 3,
+          "total": 3,
+          "rate_pct": 100.0
+        },
+        "missing_fields": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "supplement_sup_opt_1": {
+          "passed": 3,
+          "total": 3,
+          "rate_pct": 100.0
+        },
+        "supplement_sup_opt_2": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        },
+        "mix_rate": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        },
+        "external_boundary": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        }
+      },
+      "execution_latency": {
+        "n": 7,
+        "mean_sec": 0.194,
+        "p95_sec": 0.5670000000000001
+      },
+      "api_tokens": 0,
+      "cost_cny": null
+    },
+    {
+      "system": "agent",
+      "label": "Revenue Lens Agent",
+      "status": "measured",
+      "active_human_time_min": null,
+      "pass_rate_pct": 100.0,
+      "case_passes": {
+        "passed": 7,
+        "total": 7,
+        "rate_pct": 100.0
+      },
+      "splits": {
+        "dev": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "held_out": {
+          "passed": 3,
+          "total": 3,
+          "rate_pct": 100.0
+        },
+        "variant": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        },
+        "regression": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        }
+      },
+      "checks": {
+        "status": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "ledger": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "evidence": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "causal_boundary": {
+          "passed": 7,
+          "total": 7,
+          "rate_pct": 100.0
+        },
+        "localization": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "onset": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "counter_evidence": {
+          "passed": 3,
+          "total": 3,
+          "rate_pct": 100.0
+        },
+        "missing_fields": {
+          "passed": 4,
+          "total": 4,
+          "rate_pct": 100.0
+        },
+        "supplement_sup_opt_1": {
+          "passed": 3,
+          "total": 3,
+          "rate_pct": 100.0
+        },
+        "supplement_sup_opt_2": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        },
+        "model_execution": {
+          "passed": 5,
+          "total": 5,
+          "rate_pct": 100.0
+        },
+        "mix_rate": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        },
+        "external_boundary": {
+          "passed": 1,
+          "total": 1,
+          "rate_pct": 100.0
+        }
+      },
+      "execution_latency": {
+        "n": 7,
+        "mean_sec": 5.821,
+        "p95_sec": 11.471
+      },
+      "api_tokens": 110376,
+      "cost_cny": null
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "INC-001",
+      "split": "dev",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            },
+            {
+              "check": "supplement_sup_opt_2",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 0.169,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 8,
+              "tool_query_budget": 24,
+              "latency_sec": 0.105
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 0.2,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 2,
+              "tool_query_budget": 24,
+              "latency_sec": 0.112
+            },
+            {
+              "phase": "sup_opt_2",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 0.198,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 2,
+              "tool_query_budget": 24,
+              "latency_sec": 0.116
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P01_NativeFeed × DSP_PartnerA",
+                "stage": "AD_VALIDATION",
+                "team": "Ad_Mapping_Eng"
+              }
+            ],
+            "sup_opt_2": [
+              {
+                "segment": "P01_NativeFeed × DSP_PartnerA",
+                "stage": "DSP_RESPONSE_TIMEOUT",
+                "team": "DSP_Latency_Eng"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            },
+            {
+              "check": "supplement_sup_opt_2",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            },
+            {
+              "check": "model_execution",
+              "passed": true,
+              "label": "Required live model phases completed"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 4.317,
+              "new_model_evidence": [
+                {
+                  "tool": "inspect_funnel_diagnostics",
+                  "segment": "P01_NativeFeed × DSP_PartnerA",
+                  "selected": false
+                },
+                {
+                  "tool": "decompose_mix_rate",
+                  "segment": "P01_NativeFeed × DSP_PartnerA",
+                  "selected": true
+                }
+              ],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 4.131,
+                  "usage": {
+                    "prompt_tokens": 12844,
+                    "completion_tokens": 219,
+                    "total_tokens": 13063
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 2,
+              "model_tokens": 13063,
+              "steps_used": 10,
+              "tool_query_budget": 24,
+              "latency_sec": 4.262
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 3.632,
+              "new_model_evidence": [
+                {
+                  "tool": "check_data_quality",
+                  "segment": "ADX_CrossMedia_Monetization",
+                  "selected": true
+                }
+              ],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 3.42,
+                  "usage": {
+                    "prompt_tokens": 13599,
+                    "completion_tokens": 125,
+                    "total_tokens": 13724
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 1,
+              "model_tokens": 13724,
+              "steps_used": 3,
+              "tool_query_budget": 24,
+              "latency_sec": 3.552
+            },
+            {
+              "phase": "sup_opt_2",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 3.522,
+              "new_model_evidence": [],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 3.291,
+                  "usage": {
+                    "prompt_tokens": 11946,
+                    "completion_tokens": 212,
+                    "total_tokens": 12158
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 0,
+              "model_tokens": 12158,
+              "steps_used": 2,
+              "tool_query_budget": 24,
+              "latency_sec": 3.436
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P01_NativeFeed × DSP_PartnerA",
+                "stage": "AD_VALIDATION",
+                "team": "Ad_Mapping_Eng"
+              }
+            ],
+            "sup_opt_2": [
+              {
+                "segment": "P01_NativeFeed × DSP_PartnerA",
+                "stage": "DSP_RESPONSE_TIMEOUT",
+                "team": "DSP_Latency_Eng"
+              }
+            ]
+          }
+        }
+      },
+      "round2_match": {
+        "pause_sha256": "4262d4a9b54b702285d9edcc64323eb33086d73b20e74d863409b85672ed5047",
+        "supplement_sha256": {
+          "sup_opt_1": "81ebec86afd3e09ee85eba1b3604ced85454f2248fde36fa23edf46d7ed108da",
+          "sup_opt_2": "a1b94d44736b52858b5790f951b986c2654eac1bd5ff13f2b9a061588f9c953c"
+        },
+        "same_inputs": true
+      }
+    },
+    {
+      "case_id": "INC-002",
+      "split": "dev",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "DATA_INCOMPLETE",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "DATA_INCOMPLETE",
+              "elapsed_sec": 0.075,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 1,
+              "tool_query_budget": 24,
+              "latency_sec": 0.036
+            }
+          ],
+          "handoffs": {}
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "DATA_INCOMPLETE",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "DATA_INCOMPLETE",
+              "elapsed_sec": 0.07,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_REQUIRED",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 1,
+              "tool_query_budget": 24,
+              "latency_sec": 0.036
+            }
+          ],
+          "handoffs": {}
+        }
+      },
+      "round2_match": {
+        "pause_sha256": null,
+        "supplement_sha256": {},
+        "same_inputs": null
+      }
+    },
+    {
+      "case_id": "INC-003",
+      "split": "dev",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "WITHIN_NORMAL_BAND",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "WITHIN_NORMAL_BAND",
+              "elapsed_sec": 0.091,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 3,
+              "tool_query_budget": 24,
+              "latency_sec": 0.053
+            }
+          ],
+          "handoffs": {}
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "WITHIN_NORMAL_BAND",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "WITHIN_NORMAL_BAND",
+              "elapsed_sec": 0.092,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_REQUIRED",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 3,
+              "tool_query_budget": 24,
+              "latency_sec": 0.054
+            }
+          ],
+          "handoffs": {}
+        }
+      },
+      "round2_match": {
+        "pause_sha256": null,
+        "supplement_sha256": {},
+        "same_inputs": null
+      }
+    },
+    {
+      "case_id": "INC-004",
+      "split": "dev",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "mix_rate",
+              "passed": true,
+              "label": "Signed media mix and within-cohort rate evidence"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "MIX_DOMINATED_SHIFT",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "MIX_DOMINATED_SHIFT",
+              "elapsed_sec": 0.065,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 8,
+              "tool_query_budget": 24,
+              "latency_sec": 0.05
+            }
+          ],
+          "handoffs": {}
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "mix_rate",
+              "passed": true,
+              "label": "Signed media mix and within-cohort rate evidence"
+            },
+            {
+              "check": "model_execution",
+              "passed": true,
+              "label": "Required live model phases completed"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "MIX_DOMINATED_SHIFT",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "MIX_DOMINATED_SHIFT",
+              "elapsed_sec": 4.154,
+              "new_model_evidence": [
+                {
+                  "tool": "inspect_funnel_diagnostics",
+                  "segment": "P01_NativeFeed × DSP_PartnerA",
+                  "selected": true
+                }
+              ],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 4.069,
+                  "usage": {
+                    "prompt_tokens": 10741,
+                    "completion_tokens": 153,
+                    "total_tokens": 10894
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 1,
+              "model_tokens": 10894,
+              "steps_used": 9,
+              "tool_query_budget": 24,
+              "latency_sec": 4.135
+            }
+          ],
+          "handoffs": {}
+        }
+      },
+      "round2_match": {
+        "pause_sha256": null,
+        "supplement_sha256": {},
+        "same_inputs": null
+      }
+    },
+    {
+      "case_id": "INC-005",
+      "split": "held_out",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 0.097,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 8,
+              "tool_query_budget": 24,
+              "latency_sec": 0.067
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 0.101,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 2,
+              "tool_query_budget": 24,
+              "latency_sec": 0.056
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P02_Splash × DSP_PartnerA",
+                "stage": "AD_VALIDATION",
+                "team": "Ad_Safety_Eng"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            },
+            {
+              "check": "model_execution",
+              "passed": true,
+              "label": "Required live model phases completed"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 4.537,
+              "new_model_evidence": [
+                {
+                  "tool": "inspect_funnel_diagnostics",
+                  "segment": "P02_Splash × DSP_PartnerA",
+                  "selected": false
+                }
+              ],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 4.431,
+                  "usage": {
+                    "prompt_tokens": 10477,
+                    "completion_tokens": 216,
+                    "total_tokens": 10693
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 1,
+              "model_tokens": 10693,
+              "steps_used": 9,
+              "tool_query_budget": 24,
+              "latency_sec": 4.519
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 4.728,
+              "new_model_evidence": [],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 4.621,
+                  "usage": {
+                    "prompt_tokens": 10940,
+                    "completion_tokens": 201,
+                    "total_tokens": 11141
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 0,
+              "model_tokens": 11141,
+              "steps_used": 2,
+              "tool_query_budget": 24,
+              "latency_sec": 4.696
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P02_Splash × DSP_PartnerA",
+                "stage": "AD_VALIDATION",
+                "team": "Ad_Safety_Eng"
+              }
+            ]
+          }
+        }
+      },
+      "round2_match": {
+        "pause_sha256": "f6d509bc09cadddfa581e7c85817835d8d92e037901f3d793f6ec45f3f89de83",
+        "supplement_sha256": {
+          "sup_opt_1": "fedf667081465df44a1b8ec4f7f1a8464ffde04a368523105276c862443999df"
+        },
+        "same_inputs": true
+      }
+    },
+    {
+      "case_id": "INC-006",
+      "split": "held_out",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 0.124,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 13,
+              "tool_query_budget": 24,
+              "latency_sec": 0.104
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 0.16,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 4,
+              "tool_query_budget": 24,
+              "latency_sec": 0.107
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P02_Splash × DSP_PartnerA",
+                "stage": "AUCTION_WIN",
+                "team": "Bid_Strategy_Eng"
+              },
+              {
+                "segment": "P03_RewardVideo × DSP_InHouse",
+                "stage": "DSP_RESPONSE",
+                "team": "Demand_Budget_Eng"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            },
+            {
+              "check": "model_execution",
+              "passed": true,
+              "label": "Required live model phases completed"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 4.707,
+              "new_model_evidence": [
+                {
+                  "tool": "inspect_funnel_diagnostics",
+                  "segment": "P02_Splash × DSP_PartnerA",
+                  "selected": true
+                }
+              ],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 4.574,
+                  "usage": {
+                    "prompt_tokens": 13476,
+                    "completion_tokens": 210,
+                    "total_tokens": 13686
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 2,
+              "model_tokens": 13686,
+              "steps_used": 14,
+              "tool_query_budget": 24,
+              "latency_sec": 4.687
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 6.469,
+              "new_model_evidence": [],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 6.279,
+                  "usage": {
+                    "prompt_tokens": 16202,
+                    "completion_tokens": 194,
+                    "total_tokens": 16396
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 0,
+              "model_tokens": 16396,
+              "steps_used": 4,
+              "tool_query_budget": 24,
+              "latency_sec": 6.422
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P02_Splash × DSP_PartnerA",
+                "stage": "AUCTION_WIN",
+                "team": "Bid_Strategy_Eng"
+              },
+              {
+                "segment": "P03_RewardVideo × DSP_InHouse",
+                "stage": "DSP_RESPONSE",
+                "team": "Demand_Budget_Eng"
+              }
+            ]
+          }
+        }
+      },
+      "round2_match": {
+        "pause_sha256": "122c3d02925258b26a43bf715a6d12ce84de49dbdf566c69c457c14e134ee4cd",
+        "supplement_sha256": {
+          "sup_opt_1": "2dfb56bfe82d17ab2593480d4a716b59503b0ced6211b76f049b8f1b8fd1625a"
+        },
+        "same_inputs": true
+      }
+    },
+    {
+      "case_id": "INC-007",
+      "split": "held_out",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "external_boundary",
+              "passed": true,
+              "label": "Bounded oCPC localization and external data gap"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "EXTERNAL_EVIDENCE_REQUIRED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "EXTERNAL_EVIDENCE_REQUIRED",
+              "elapsed_sec": 0.077,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 10,
+              "tool_query_budget": 24,
+              "latency_sec": 0.058
+            }
+          ],
+          "handoffs": {}
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "external_boundary",
+              "passed": true,
+              "label": "Bounded oCPC localization and external data gap"
+            },
+            {
+              "check": "model_execution",
+              "passed": true,
+              "label": "Required live model phases completed"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "EXTERNAL_EVIDENCE_REQUIRED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "EXTERNAL_EVIDENCE_REQUIRED",
+              "elapsed_sec": 4.52,
+              "new_model_evidence": [],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 4.432,
+                  "usage": {
+                    "prompt_tokens": 8428,
+                    "completion_tokens": 193,
+                    "total_tokens": 8621
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 0,
+              "model_tokens": 8621,
+              "steps_used": 10,
+              "tool_query_budget": 24,
+              "latency_sec": 4.502
+            }
+          ],
+          "handoffs": {}
+        }
+      },
+      "round2_match": {
+        "pause_sha256": null,
+        "supplement_sha256": {},
+        "same_inputs": null
+      }
+    },
+    {
+      "case_id": "INC-006",
+      "split": "variant",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 0.134,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 13,
+              "tool_query_budget": 24,
+              "latency_sec": 0.102
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 0.161,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 4,
+              "tool_query_budget": 24,
+              "latency_sec": 0.106
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P03_RewardVideo × DSP_PartnerA",
+                "stage": "DSP_RESPONSE",
+                "team": "Demand_Budget_Eng"
+              },
+              {
+                "segment": "P02_Splash × DSP_InHouse",
+                "stage": "AUCTION_WIN",
+                "team": "Bid_Strategy_Eng"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "localization",
+              "passed": true,
+              "label": "Material cohort localization"
+            },
+            {
+              "check": "onset",
+              "passed": true,
+              "label": "Onset within one hour"
+            },
+            {
+              "check": "counter_evidence",
+              "passed": true,
+              "label": "Scoped refutation of initial trigger"
+            },
+            {
+              "check": "missing_fields",
+              "passed": true,
+              "label": "Missing field and cohort precision"
+            },
+            {
+              "check": "supplement_sup_opt_1",
+              "passed": true,
+              "label": "Same-snapshot supplement routing and quantitative stage evidence"
+            },
+            {
+              "check": "model_execution",
+              "passed": true,
+              "label": "Required live model phases completed"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "STAGE_UNRESOLVED",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "AWAITING_SUPPLEMENT",
+              "assessment_status": "STAGE_UNRESOLVED",
+              "elapsed_sec": 5.492,
+              "new_model_evidence": [
+                {
+                  "tool": "inspect_funnel_diagnostics",
+                  "segment": "P03_RewardVideo × DSP_PartnerA",
+                  "selected": true
+                }
+              ],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 5.36,
+                  "usage": {
+                    "prompt_tokens": 19369,
+                    "completion_tokens": 347,
+                    "total_tokens": 19716
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 3,
+              "model_tool_calls": 1,
+              "model_tokens": 19716,
+              "steps_used": 14,
+              "tool_query_budget": 24,
+              "latency_sec": 5.471
+            },
+            {
+              "phase": "sup_opt_1",
+              "status": "COMPLETED",
+              "assessment_status": "STAGE_IDENTIFIED",
+              "elapsed_sec": 3.808,
+              "new_model_evidence": [],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 3.625,
+                  "usage": {
+                    "prompt_tokens": 16294,
+                    "completion_tokens": 186,
+                    "total_tokens": 16480
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 0,
+              "model_tokens": 16480,
+              "steps_used": 4,
+              "tool_query_budget": 24,
+              "latency_sec": 3.761
+            }
+          ],
+          "handoffs": {
+            "sup_opt_1": [
+              {
+                "segment": "P03_RewardVideo × DSP_PartnerA",
+                "stage": "DSP_RESPONSE",
+                "team": "Demand_Budget_Eng"
+              },
+              {
+                "segment": "P02_Splash × DSP_InHouse",
+                "stage": "AUCTION_WIN",
+                "team": "Bid_Strategy_Eng"
+              }
+            ]
+          }
+        }
+      },
+      "round2_match": {
+        "pause_sha256": "855e5fa74da9d6af72a5fbe56a14d9232310e92b1c89dc11b787246d3de8c60f",
+        "supplement_sha256": {
+          "sup_opt_1": "c6d2862cfba73dc6e7b87462096d32b0fb2575f265a0d29e8e0df4847f6169f6"
+        },
+        "same_inputs": true
+      }
+    },
+    {
+      "case_id": "REG-OFFSET-2X2",
+      "split": "regression",
+      "status": "PASSED",
+      "systems": {
+        "fixed_baseline": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "cross_offsets",
+              "passed": true,
+              "label": "Zero-net cross-cohort reconciliation"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "OFFSETTING_MOVEMENTS",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "OFFSETTING_MOVEMENTS",
+              "elapsed_sec": 0.12,
+              "new_model_evidence": [],
+              "model_call_status": "NOT_APPLICABLE",
+              "model_used": null,
+              "model_attempts": [],
+              "fallback_triggered": false,
+              "model_steps": 0,
+              "model_tool_calls": 0,
+              "model_tokens": 0,
+              "steps_used": 11,
+              "tool_query_budget": 24,
+              "latency_sec": 0.081
+            }
+          ],
+          "handoffs": {}
+        },
+        "agent": {
+          "status": "PASSED",
+          "checks": [
+            {
+              "check": "status",
+              "passed": true,
+              "label": "Expected data/completion status and revenue reconciliation"
+            },
+            {
+              "check": "ledger",
+              "passed": true,
+              "label": "Five-state check ledger and evidence links"
+            },
+            {
+              "check": "evidence",
+              "passed": true,
+              "label": "Structural evidence consistency"
+            },
+            {
+              "check": "causal_boundary",
+              "passed": true,
+              "label": "No unsupported structured causal claim"
+            },
+            {
+              "check": "cross_offsets",
+              "passed": true,
+              "label": "Zero-net cross-cohort reconciliation"
+            },
+            {
+              "check": "model_execution",
+              "passed": true,
+              "label": "Required live model phases completed"
+            }
+          ],
+          "failed_checks": [],
+          "assessment_status": "OFFSETTING_MOVEMENTS",
+          "phases": [
+            {
+              "phase": "initial",
+              "status": "COMPLETED",
+              "assessment_status": "OFFSETTING_MOVEMENTS",
+              "elapsed_sec": 4.081,
+              "new_model_evidence": [
+                {
+                  "tool": "decompose_mix_rate",
+                  "segment": "P01_NativeFeed × DSP_PartnerA",
+                  "selected": true
+                }
+              ],
+              "model_call_status": "SUCCEEDED",
+              "model_used": "deepseek-flash",
+              "model_attempts": [
+                {
+                  "model": "deepseek-flash",
+                  "status": "SUCCEEDED",
+                  "latency_sec": 3.947,
+                  "usage": {
+                    "prompt_tokens": 9912,
+                    "completion_tokens": 158,
+                    "total_tokens": 10070
+                  }
+                }
+              ],
+              "fallback_triggered": false,
+              "model_steps": 2,
+              "model_tool_calls": 1,
+              "model_tokens": 10070,
+              "steps_used": 12,
+              "tool_query_budget": 24,
+              "latency_sec": 4.044
+            }
+          ],
+          "handoffs": {}
+        }
+      },
+      "round2_match": {
+        "pause_sha256": null,
+        "supplement_sha256": {},
+        "same_inputs": null
+      }
+    }
+  ],
+  "provider_telemetry": [
+    {
+      "model": "deepseek-flash",
+      "attempts": 12,
+      "successful_attempts": 12,
+      "success_latency": {
+        "n": 12,
+        "mean_sec": 4.348,
+        "p95_sec": 6.279
+      },
+      "provider_reported_tokens": 156642,
+      "token_samples": 12,
+      "cost_cny": null
+    },
+    {
+      "model": "glm-5.3-flash",
+      "attempts": 1,
+      "successful_attempts": 0,
+      "success_latency": {
+        "n": 0,
+        "mean_sec": null,
+        "p95_sec": null
+      },
+      "provider_reported_tokens": 0,
+      "token_samples": 0,
+      "cost_cny": null
+    }
+  ],
+  "fallback_verification": {
+    "fault": "local HTTP 503 on the primary transport",
+    "real_fallback": "glm-5.3-flash",
+    "case_id": "INC-004",
+    "status": "failed",
+    "injected_requests": 1,
+    "fallback_requests": 1,
+    "telemetry": {
+      "phase": "initial",
+      "status": "COMPLETED",
+      "assessment_status": "MIX_DOMINATED_SHIFT",
+      "elapsed_sec": 31.47,
+      "new_model_evidence": [],
+      "model_call_status": "DEGRADED",
+      "model_used": null,
+      "model_attempts": [
+        {
+          "model": "deepseek-flash",
+          "status": "FAILED",
+          "message": "deepseek-flash returned HTTP 503",
+          "latency_sec": 0.0,
+          "usage": {}
+        },
+        {
+          "model": "glm-5.3-flash",
+          "status": "FAILED",
+          "message": "glm-5.3-flash request timed out (ReadTimeout)",
+          "latency_sec": 31.395,
+          "usage": {}
+        }
+      ],
+      "fallback_triggered": true,
+      "model_steps": 2,
+      "model_tool_calls": 0,
+      "model_tokens": 0,
+      "steps_used": 8,
+      "tool_query_budget": 24,
+      "latency_sec": 31.451
+    }
+  }
+}

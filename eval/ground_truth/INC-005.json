@@ -1,0 +1,48 @@
+{
+  "initial_status": "AWAITING_SUPPLEMENT",
+  "assessment_status": "STAGE_UNRESOLVED",
+  "total_delta_cny": -41310.0,
+  "localizations": {
+    "P02_Splash \u00d7 DSP_PartnerA": -41310.0,
+    "Perf_Finance": -41310.0
+  },
+  "onsets": {
+    "P02_Splash \u00d7 DSP_PartnerA": "2026-11-23 07:00"
+  },
+  "missing": {
+    "scopes": [
+      {
+        "placement_id": "P02_Splash",
+        "dsp_id": "DSP_PartnerA"
+      }
+    ],
+    "fields": [
+      "responses",
+      "valid_responses",
+      "wins",
+      "timeout_count",
+      "top_filter_reason_code"
+    ],
+    "team": "Alliance Data Support / ADX Gateway",
+    "supports_csv_upload": true
+  },
+  "refuted_changes": [
+    "CHG-1123-02"
+  ],
+  "branches": {
+    "sup_opt_1": [
+      {
+        "segment": "P02_Splash \u00d7 DSP_PartnerA",
+        "stage": "AD_VALIDATION",
+        "team": "Ad_Safety_Eng",
+        "factor": "lmdi_valid_rate_cny",
+        "support_change": "CHG-1123-01",
+        "metrics": {
+          "baseline_response_rate": 0.85,
+          "anomaly_response_rate": 0.85,
+          "anomaly_valid_rate": 0.45
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "qid": "Q01",
+    "case_id": "INC-001",
+    "compare": "dod",
+    "question": "From 09:00 to 12:59 on 2026-11-17 and 2026-11-18, compare CTR and revenue per thousand requests (RPM) for P01_NativeFeed by DSP. Which DSP had the largest absolute RPM change?",
+    "category": "ratio_slice"
+  },
+  {
+    "qid": "Q02",
+    "case_id": "INC-001",
+    "compare": "dod",
+    "question": "Before the 09:00 anomaly onset (hours 00:00\u201308:59), did P01_NativeFeed \u00d7 DSP_PartnerA already show an IPR drop between 2026-11-17 and 2026-11-18?",
+    "category": "pre_onset"
+  },
+  {
+    "qid": "Q03",
+    "case_id": "INC-001",
+    "compare": "dod",
+    "question": "After the 14:00 traffic rule change (hours 14:00\u201323:59), how did DSP_InHouse revenue and RPM on P01_NativeFeed change between 2026-11-17 and 2026-11-18?",
+    "category": "post_change"
+  },
+  {
+    "qid": "Q04",
+    "case_id": "INC-001",
+    "compare": "dod",
+    "question": "On P03_RewardVideo, which DSP drove the positive revenue gain between 2026-11-17 and 2026-11-18, and what were its exact revenue delta and eCPM change?",
+    "category": "offset"
+  },
+  {
+    "qid": "Q05",
+    "case_id": "INC-001",
+    "compare": "dod",
+    "question": "For P01_NativeFeed during 09:00\u201317:59 across 2026-11-17 and 2026-11-18, rank media_type by absolute revenue change and report exact CTR (sum of clicks / sum of impressions) for each media_type.",
+    "category": "ratio_ranking"
+  },
+  {
+    "qid": "Q06",
+    "case_id": "INC-004",
+    "compare": "wow",
+    "question": "For P01_NativeFeed \u00d7 DSP_PartnerA, compare each media_type's eCPM between baseline and current date. Did any individual media_type experience an eCPM collapse, or did overall eCPM drop because of traffic share shift?",
+    "category": "mix_rate"
+  },
+  {
+    "qid": "Q07",
+    "case_id": "INC-005",
+    "compare": "wow",
+    "question": "On INC-005, compare P02_Splash revenue and IPR between baseline and current date during 07:00\u201312:59 vs 13:00\u201323:59 by campaign_tier (`Perf_Finance`, `Perf_General`, `Standard`). Which tier dropped during 07:00\u201312:59?",
+    "category": "split_windows"
+  },
+  {
+    "qid": "Q08",
+    "case_id": "INC-006",
+    "compare": "wow",
+    "question": "Compare afternoon hours 13:00\u201323:59 by placement_id and dsp_id for revenue and RPM. Which placement \u00d7 DSP slices changed?",
+    "category": "concurrent"
+  },
+  {
+    "qid": "Q09",
+    "case_id": "INC-001",
+    "compare": "dod",
+    "question": "List all logged changes affecting P01_NativeFeed on 2026-11-18 between 08:00 and 15:00 with their exact timestamps and owner teams.",
+    "category": "changes"
+  },
+  {
+    "qid": "Q10",
+    "case_id": "INC-001",
+    "compare": "dod",
+    "question": "Compare landing_page_load_time_ms and post-click conversion_rate by media_type for P01_NativeFeed on 2026-11-18.",
+    "category": "external_boundary"
+  }
+]

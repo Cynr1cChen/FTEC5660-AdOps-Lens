@@ -1,0 +1,7 @@
+[
+  {"qid":"V01","case_id":"INC-001","compare":"dod","question":"看 P01_NativeFeed 的 DSP_PartnerA，今天与昨天 10:00–11:59 的 IPR 各是多少？差了多少个百分点？","rubric":"Return both dates' weighted IPR and their signed difference for exactly these hours."},
+  {"qid":"V02","case_id":"INC-001","compare":"dod","question":"For P03_RewardVideo, rank DSPs by absolute revenue movement during 16:00–19:59 across the two days. Give the signed change and weighted CTR on each day for each DSP.","rubric":"All observed DSPs, descending absolute revenue delta, both CTRs, exact scope."},
+  {"qid":"V03","case_id":"INC-005","compare":"wow","question":"比较 P02_Splash 在 08:00–10:59 两天的展示量。按 campaign_tier 列出 Perf_Finance、Perf_General、Standard 和 Trial_New。没有记录的分组也请说明。","rubric":"Both dates' impressions for observed tiers, explicitly name both absent tiers without giving them zero."},
+  {"qid":"V04","case_id":"INC-006","compare":"wow","question":"For the full project in hours 00:00–06:59, did any placement × DSP pair change its revenue? Give the differences for all observed pairs.","rubric":"Full project, both cases' comparison dates, all observed pairs with correct signed morning deltas."},
+  {"qid":"V05","case_id":"INC-001","compare":"dod","question":"For P01_NativeFeed this comparison, can you give both click volume and purchase_refund_rate? Report what is available and specify the limitation on the other metric.","rubric":"Both dates' clicks, correct unavailable field, no inferred refund rate."}
+]

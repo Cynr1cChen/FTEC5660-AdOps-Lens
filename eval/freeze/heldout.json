@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "recorded_at_utc": "2026-11-27T08:47:54.498543+00:00",
+  "files": {
+    "data/cases/INC-005/change_logs.csv": "d8efe9c18acea3a5bd4b6799f6dcf9fe2a021139183a13a687b746f446699838",
+    "data/cases/INC-005/data_metadata.json": "d964bbbec269c4a4348f02cdc591de20bd81bc7d0ca0a12b10a2e21a2ddecc49",
+    "data/cases/INC-005/metrics_hourly.csv": "64276353d4e3ee32a26c67c18787f6b2b8d6f8ecc72e8557a22c082e251b0ea7",
+    "data/cases/INC-005/sup_opt_1.csv": "fedf667081465df44a1b8ec4f7f1a8464ffde04a368523105276c862443999df",
+    "data/cases/INC-006/change_logs.csv": "290f05ad9cb78b731976bbe0aae13b6e6fa5abdd11a385270d2715b8568ab2b6",
+    "data/cases/INC-006/data_metadata.json": "c9d92c1cd5ee1e9f94b685f82f71b02fd97cec23bae52d7c61dd2935e3669bcd",
+    "data/cases/INC-006/metrics_hourly.csv": "aee62b62c279bfb53ce765657529be81a0ea967bf602909c206746d27a8419b0",
+    "data/cases/INC-006/sup_opt_1.csv": "2dfb56bfe82d17ab2593480d4a716b59503b0ced6211b76f049b8f1b8fd1625a",
+    "data/cases/INC-007/change_logs.csv": "ad9984e795a9abf5a7847644444ae054cd0aab08dddd6995dcc9b14cb99186a6",
+    "data/cases/INC-007/data_metadata.json": "c5c011ded148c18dc40e38e079599533b2c9e3495a466917e325ee0bda43dee2",
+    "data/cases/INC-007/metrics_hourly.csv": "d1c3e7323cf3d5e38d191db8329af7e434f00b754fea0c9bf3b28065e344aedf",
+    "data/generate_heldout.py": "10cca9e56ea2ab7ab27604d36ce3ccaea291f9a058d05fd3d7b5d1cbc83a724a",
+    "eval/ground_truth/INC-005.json": "6ce4fa5eb0e10b345a1c73d5a92d2a59b6313678996e87e73f91cff0223b8cc0",
+    "eval/ground_truth/INC-006.json": "c4e0413b5a18d8ea48133b22c12d5ca41a75f700e96ab032dbca1fafe58bb9cf",
+    "eval/ground_truth/INC-007.json": "330b032c40162a92e4daae75f8e2a46e7f42d4dac2e7ee63ba94eb22ac317c7b",
+    "eval/ground_truth/variant_01/INC-006.json": "b045140086b6b3c06945628eb928716f8cfdd131843e3dba8bfce0938b4252b9",
+    "eval/heldout/variant_01/INC-006/change_logs.csv": "aaf188d1dc2b10ee6dc8cb4c7b4aa6dd1de0c5a0be94d40c5c55b8a1dd9b63d4",
+    "eval/heldout/variant_01/INC-006/data_metadata.json": "87c221d99b0d1b7d7a9661ef1e3c39a8c05e06e214ec7322a95b3bfb35a83460",
+    "eval/heldout/variant_01/INC-006/metrics_hourly.csv": "6b879e64083f29196ffdf0b815e4a87273f77a6691e4663b8efa9a62751134a2",
+    "eval/heldout/variant_01/INC-006/sup_opt_1.csv": "c6d2862cfba73dc6e7b87462096d32b0fb2575f265a0d29e8e0df4847f6169f6"
+  },
+  "rules_sha256": "5f088834e6dfdec4c30ed2035a21b9cb6da1599a05dfb4e5d326b6d010bd3697"
+}

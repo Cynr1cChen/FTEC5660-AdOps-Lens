@@ -1,0 +1,18 @@
+{
+  "wow": {
+    "total_delta_cny": -40300,
+    "dominant_slice": "P01_NativeFeed \u00d7 DSP_PartnerA",
+    "onset_bucket": "2026-11-18 09:00"
+  },
+  "pre_supplement_status": "AWAITING_SUPPLEMENT",
+  "branches": {
+    "sup_opt_1": {
+      "team": "Ad_Mapping_Eng",
+      "valid_rate": 0.36
+    },
+    "sup_opt_2": {
+      "team": "DSP_Latency_Eng",
+      "timeout_rate": 0.58
+    }
+  }
+}
